@@ -1,0 +1,15 @@
+# ── Core ─────────────────────────────────────────────────────────────────────────
+streamlit>=1.35.0
+openai-whisper>=20231117
+requests>=2.31.0
+
+# ── Audio / Video Processing ──────────────────────────────────────────────────────
+ffmpeg-python>=0.2.0          # Python bindings (system ffmpeg binary also required)
+
+# ── Optional: Speaker Diarization ────────────────────────────────────────────────
+# Uncomment only if you need speaker diarization:
+# pyannote.audio>=3.1.1
+# torch>=2.0.0
+
+# ── Utilities ────────────────────────────────────────────────────────────────────
+numpy>=1.24.0
